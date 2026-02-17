@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="calculator">
+      <input type="text" id="display" placeholder="0" readonly />
+      <div class="buttons">
+        <button onclick="call(7)">7</button>
+        <button onclick="call(8)">8</button>
+        <button onclick="call(9)">9</button>
+        <button id="divi" onclick="call('/')">/</button>
+
+        <button onclick="call(4)">4</button>
+        <button onclick="call(5)">5</button>
+        <button onclick="call(6)">6</button>
+        <button id="multi" onclick="call('*')">*</button>
+
+        <button onclick="call(1)">1</button>
+        <button onclick="call(2)">2</button>
+        <button onclick="call(3)">3</button>
+
+        <button id="sub" onclick="call('-')">-</button>
+        <button onclick="call(0)" class="zero">0</button>
+
+        <button id="addi" onclick="call('+')">+</button>
+        <button onclick="eqlclick()">=</button>
+        <button onclick="cleardisplay()">C</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

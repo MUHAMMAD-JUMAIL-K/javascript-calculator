@@ -1,0 +1,42 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 500px;
+  font-family: Arial, sans-serif;
+}
+.calculator {
+  background-color: rgb(0, 0, 0);
+  width: 240px;
+  border: 20px solid black;
+  border-radius: 15px;
+}
+input {
+  width: 233px;
+  height: 50px;
+}
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 10px;
+}
+button {
+  height: 35px;
+  background-color: white;
+  border-radius: 5px;
+  transition:
+    transform 0.1s ease,
+    background-color 0.5s ease;
+}
+
+button:hover {
+  background-color: wheat;
+}
+button:active {
+  transform: translateY(1px);
+}
+
+/* .zero {
+  grid-column: span 2;
+} */
